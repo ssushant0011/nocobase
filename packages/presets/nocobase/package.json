@@ -77,7 +77,7 @@
     "@nocobase/plugin-workflow-parallel": "1.6.21",
     "@nocobase/plugin-workflow-request": "1.6.21",
     "@nocobase/plugin-workflow-response-message": "1.6.21",
-    "@nocobase/plugin-workflow-sql": "1.6.21",
+    "@nocobase/plugin-workflow-sql": "2.0.30",
     "@nocobase/server": "1.6.21",
     "cronstrue": "^2.11.0",
     "fs-extra": "^11.1.1"
